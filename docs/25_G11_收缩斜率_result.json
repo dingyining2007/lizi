@@ -1,0 +1,26 @@
+{
+  "ES_stage0": {
+    "es": 0.28,
+    "ratio_to_first": 1.0,
+    "cum_decay": 1.0
+  },
+  "ES_stage1": {
+    "es": 0.18,
+    "ratio_to_first": 0.6428571428571428,
+    "cum_decay": 1.5555555555555558
+  },
+  "ES_stage2": {
+    "es": 0.08,
+    "ratio_to_first": 0.2857142857142857,
+    "cum_decay": 3.5000000000000004
+  },
+  "ES_stage3": {
+    "es": 0.013,
+    "ratio_to_first": 0.04642857142857142,
+    "cum_decay": 21.53846153846154
+  },
+  "lambda_per_stage": 1.023280081902571,
+  "half_life_stages": 0.6773777705818196,
+  "decay_total": 21.53846153846154,
+  "note": "ES0=Honorton1985 0.28; ES1=HarrisRosenthal1988 0.18; ES2=TressoldiStorm2024 0.08; ES3=MiltonWiseman1999 0.013"
+}

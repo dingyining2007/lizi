@@ -1,0 +1,32 @@
+{
+  "EA_dlnx_dlnz_fixed_n_kappa": -0.635771334693451,
+  "EB_dlnx_dlnn_critical_line": -1.635771334693451,
+  "EC_dlnx_dlnn_fixed_gamma_kappa": -0.36422866530654896,
+  "identity_EA_plus_EC": -1.0,
+  "identity_EB_minus_EA_plus_1": 0.0,
+  "identity_ok": true,
+  "dlnx_dlnz_true": 0.36422866530654896,
+  "dlny_dlnz": -0.635771334693451,
+  "dlny_dlnn_critical": -0.635771334693451,
+  "dlny_dlnn_fixed_gamma_kappa": 0.635771334693451,
+  "acc1_label_wrong_CEEM_F43": true,
+  "acc2_chain_rule_wrong": true,
+  "acc3_constraint_sets_exclusive": true,
+  "diff1_source": {
+    "x_eq_y_over_n": true,
+    "dlnx_dlnn_minus_dlny_dlnn": -1.0
+  },
+  "yb_note_1_B_fd_ok": {
+    "their_fd": -1.6357713307654749,
+    "diff_to_closed": 3.93e-09,
+    "note": "我一开始怀疑它 B 行 fd 调错函数，复核其脚本用的是 x_of_n，正确 → 我撤回该怀疑"
+  },
+  "yb_note_2_dlny_sign": {
+    "fixed_gamma_kappa": 0.635771334693451,
+    "critical_line": -0.635771334693451,
+    "note": "元宝表里 dlny/dlnn 写 -0.63577 是临界线口径；固定 gamma,kappa 时为 +0.63577（符号相反）"
+  },
+  "ceem_note_7_vs_10_count": {
+    "7_events_10_dim_hits": "F41 写「7 处错配（锚点 4 / 群 1 / 分支 2 / 名称 3）」相加 10 ≠ 7 → 须写死是「事件数」还是「维命中数」"
+  }
+}

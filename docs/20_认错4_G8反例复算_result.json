@@ -1,0 +1,14 @@
+{
+  "power_theta_0": 0.050000000000000044,
+  "power_theta_1": 0.2595110228414442,
+  "power_theta_2": 0.6387600313123353,
+  "power_theta_3": 0.9123145367502965,
+  "power_theta_3.289707": 0.9499999738135517,
+  "power_theta_5": 0.9996033849954737,
+  "bern_p1_09_power": 0.9,
+  "bern_size": 0.5,
+  "CP_x1_n1_oneside_lower": 0.05,
+  "CP_x1_n1_twoside_lower": 0.025,
+  "CP_x0_n1_oneside_upper": 0.95,
+  "CP_x0_n1_twoside_upper": 0.9750000000000001
+}

@@ -1,0 +1,103 @@
+{
+  "F38_A_from_rebuild": 67233.91400618973,
+  "F38_t_max_rebuild": 1.3273164037886603e-08,
+  "F37_grid_size": 9,
+  "F37_check": {
+    "grid": 9,
+    "unconditional_allowed": 3,
+    "evidence_gated": 6,
+    "forbidden": 3
+  },
+  "F37_rebuild_consistent": true,
+  "F38_identity_rebuild": 58765189503.8327,
+  "F38_identity_err": 0.0,
+  "F38_R1_err": 0.0,
+  "F38_R2_err": 0.0,
+  "F38_R3_err": 0.0,
+  "F38_d1_plus10_rebuild": 0.04880884817015163,
+  "F38_d1_plus10_err": 0.0,
+  "F38_d2_plus10_rebuild": 0.10000000000000009,
+  "F38_d2_plus10_err": 0.0,
+  "F38_d3_plus10_rebuild": 0.15368973298716693,
+  "F38_d3_plus10_err": 0.0,
+  "F39_pairs": 6,
+  "F39_strict_inversions_strictdef": 6,
+  "F39_year_inversions_strictdef": 5,
+  "F39_strict_ordered_pairs": 0,
+  "F39_year_ordered_pairs": 1,
+  "F39_named_inversions_match": true,
+  "F39_NOTE": "同名不同义：CEEM 的 inversions 实为 ordered pairs（严格逆序对的补数）；同一单调性结论，措辞须写死定义",
+  "F40_gamma_c_rebuild": 6.4,
+  "F40_A_rebuild": 0.025090812442502775,
+  "F40_B_rebuild": 0.025090812442502775,
+  "F40_section_err_rebuild": 0.0,
+  "F40_consistent": true,
+  "memefast_correct": 0.03321140329765719,
+  "memefast_general_formula": 0.06168693231778321,
+  "memefast_ratio": 1.8574021628930912,
+  "memefast_discriminant_literal": 0.23734393591410247,
+  "memefast_discriminant_literal_v2": 0.23734393591410244,
+  "memefast_discriminant_wallratio": 0.5255809238460674,
+  "zhipu_x_wall": 0.01,
+  "zhipu_nx": 0.1,
+  "zhipu_f_at_xwall": 1.302585092994046,
+  "zhipu_k_ln_n_minus_1": 1.302585092994046,
+  "zhipu_deriv_nx_lt_1": -200.0,
+  "zhipu_deriv_nx_gt_1": 0.0,
+  "ceem_kstar_first_anchor": 0.32881734197001083,
+  "ceem_ols_slope": -1.0020450953339468,
+  "ceem_ols_intercept": 0.382507497564247,
+  "ceem_kstar_intercept_anchor": -0.6471074914901943,
+  "ceem_kstar_intercept_anchor_neg": -0.6457867959271193,
+  "ceem_kstar_first_anchor_ols": -0.3357855232144802,
+  "action_exact": 6.612325815763037e-16,
+  "action_exact_note": "t_max 用 CEEM JSON 的 t_max（1.3273164037854892e-08）",
+  "action_rounded": 6.608460000000001e-16,
+  "yb_keys": [
+    "unified_group",
+    "A_equals_B_at_zn",
+    "doubao_identity",
+    "nmax_inverse",
+    "elasticity",
+    "wall_ratio",
+    "memefast_general_form_missing_n",
+    "memefast_discriminant",
+    "zhipu_branch",
+    "CEEM_kstar_anchor",
+    "action_rounding",
+    "DF37",
+    "new_urls_in_two_packages",
+    "union_still"
+  ],
+  "unified_group_x_vs_mine": {
+    "1": 1.3877787807814457e-17,
+    "2": 0.0,
+    "4": 0.0,
+    "6": 3.469446951953614e-18,
+    "6.4": 3.469446951953614e-18,
+    "8": 0.0
+  },
+  "unified_group_max_diff": 1.3877787807814457e-17,
+  "mismatch_summary": {
+    "memefast_missing_n": {
+      "ratio": 1.8574021628930912,
+      "is_self_contradictory": true
+    },
+    "memefast_discriminant": {
+      "literal": 0.23734393591410247,
+      "wall_ratio": 0.5255809238460674
+    },
+    "zhipu_branch": {
+      "deriv_lt1": -200.0,
+      "deriv_gt1": 0.0
+    },
+    "ceem_kstar_anchor": {
+      "first": 0.32881734197001083,
+      "intercept": -0.6471074914901943
+    },
+    "action_rounding": {
+      "exact": 6.612325815763037e-16,
+      "rounded": 6.608460000000001e-16
+    }
+  }
+}

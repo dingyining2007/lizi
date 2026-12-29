@@ -1,0 +1,13 @@
+{
+  "G6_dw": 0.072966,
+  "G6_db": 0.65963,
+  "G6_ratio": 9.040237919030782,
+  "G6_acc_lower_bound": 0.8893834422327669,
+  "G6_ceem_LOO": 1.0,
+  "G6_lower_le_LOO": true,
+  "G6_ratio_for_acc_05": 2.0,
+  "G6_acc_at_ratio_2": 0.5,
+  "G6_acc_at_ratio_9p04": 0.8893834422327669,
+  "G6_ratio_for_acc_075": 4.0,
+  "G6_err_upper": 0.11061655776723314
+}
